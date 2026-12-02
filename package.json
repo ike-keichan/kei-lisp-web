@@ -21,8 +21,8 @@
     "fix:lint": "eslint . --fix"
   },
   "dependencies": {
-    "kei-lisp": "^3.0.1",
-    "kei-lisp-plugin-graphics": "^4.0.0",
+    "kei-lisp": "^3.0.2",
+    "kei-lisp-plugin-graphics": "^4.0.1",
     "vue": "^3.5.46"
   },
   "devDependencies": {
