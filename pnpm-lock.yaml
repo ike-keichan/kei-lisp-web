@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       kei-lisp:
-        specifier: ^3.0.1
-        version: 3.0.1
+        specifier: ^3.0.2
+        version: 3.0.2
       kei-lisp-plugin-graphics:
-        specifier: ^4.0.0
-        version: 4.0.0(kei-lisp@3.0.1)
+        specifier: ^4.0.1
+        version: 4.0.1(kei-lisp@3.0.2)
       vue:
         specifier: ^3.5.46
         version: 3.5.46(typescript@6.0.3)
@@ -2371,14 +2371,14 @@ packages:
     resolution: {integrity: sha512-eQQBjBnsVtGacsG9uJNB8qOr3yA8rga4wAaGG1qRcBzSIvfhERLrWxMAM1hp5fcS6Abo8M4+bUBTekYR0qTPQw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  kei-lisp-plugin-graphics@4.0.0:
-    resolution: {integrity: sha512-W+PlrWUawnlfBT3Jxf/xJhX4ko8aYn+aCcwJW8CxH4o0DAO/bD4xalx+iYKpnCa1lPHT+t6GOuhj2UXPKWgeJg==}
+  kei-lisp-plugin-graphics@4.0.1:
+    resolution: {integrity: sha512-EXTn4jMrnQTLPZDIbafl0Q1jxjnqkE7Mfichhkh1CB9wPqs7bqt/fMSOICLXr7gdQNwBxd9vdD19hkyOchWXfA==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       kei-lisp: ^3.0.1
 
-  kei-lisp@3.0.1:
-    resolution: {integrity: sha512-O8bP5RQ7LPn9VzSTniktHOWGjHr12dieARZVUta30xViQSiiu/ZRmU23nNOsDHCJuJXaAyTBS7eKsIPUgyNx4A==}
+  kei-lisp@3.0.2:
+    resolution: {integrity: sha512-UUTvZfPCrb9T4s3R46Px8VPQPKMX2X8l/fCZfREDPWQDmZxLJghHPF6tVlEj7QiEB8OM/ZZcOnhirKAW6NaZUA==}
     engines: {node: '>=24.0.0'}
     hasBin: true
 
@@ -5545,11 +5545,11 @@ snapshots:
 
   jsx-ast-utils-x@0.1.0: {}
 
-  kei-lisp-plugin-graphics@4.0.0(kei-lisp@3.0.1):
+  kei-lisp-plugin-graphics@4.0.1(kei-lisp@3.0.2):
     dependencies:
-      kei-lisp: 3.0.1
+      kei-lisp: 3.0.2
 
-  kei-lisp@3.0.1: {}
+  kei-lisp@3.0.2: {}
 
   keyv@5.6.0:
     dependencies:
