@@ -22,8 +22,8 @@
   },
   "dependencies": {
     "kei-lisp": "^3.0.2",
-    "kei-lisp-plugin-graphics": "^4.0.1",
-    "vue": "^3.5.46"
+    "kei-lisp-plugin-graphics": "^4.0.2",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
