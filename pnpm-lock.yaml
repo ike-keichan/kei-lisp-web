@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       kei-lisp:
-        specifier: ^3.0.2
-        version: 3.0.2
+        specifier: ^3.1.0
+        version: 3.1.0
       kei-lisp-plugin-graphics:
         specifier: ^4.0.2
-        version: 4.0.2(kei-lisp@3.0.2)
+        version: 4.0.2(kei-lisp@3.1.0)
       vue:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3)
@@ -2112,8 +2112,8 @@ packages:
     peerDependencies:
       kei-lisp: ^3.0.1
 
-  kei-lisp@3.0.2:
-    resolution: {integrity: sha512-UUTvZfPCrb9T4s3R46Px8VPQPKMX2X8l/fCZfREDPWQDmZxLJghHPF6tVlEj7QiEB8OM/ZZcOnhirKAW6NaZUA==}
+  kei-lisp@3.1.0:
+    resolution: {integrity: sha512-2H9y9I3sEkBGnVfZOKt/Z3zb0G/gg6ak7aeQGswsLg7/uDWK3FoJTP4jW/u9JdgHONUvByx+EDs42ws1UOyHnQ==}
     engines: {node: '>=24.0.0'}
     hasBin: true
 
@@ -4798,11 +4798,11 @@ snapshots:
 
   jsx-ast-utils-x@0.1.0: {}
 
-  kei-lisp-plugin-graphics@4.0.2(kei-lisp@3.0.2):
+  kei-lisp-plugin-graphics@4.0.2(kei-lisp@3.1.0):
     dependencies:
-      kei-lisp: 3.0.2
+      kei-lisp: 3.1.0
 
-  kei-lisp@3.0.2: {}
+  kei-lisp@3.1.0: {}
 
   keyv@5.6.0:
     dependencies:
